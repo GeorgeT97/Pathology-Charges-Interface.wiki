@@ -1,4 +1,4 @@
-**# Welcome to the Pathology-Charges-Interface wiki!**
+# **Welcome to the Pathology-Charges-Interface wiki!**
 
 This wiki contains a brief overview of the Pathology Charges Interface, currently under development, by the main software developer George Thornton. 
 
@@ -28,4 +28,4 @@ Two of the features don't function fully. I have tried for weeks, in trying diff
 1- Import New Charges Data 
 2- Re-Process Charges Records 
 
-I have identified what type of problem it is though. The problem is with the cross-table SQL querying. 
+I have identified what type of problem it is though. The problem is with the cross-table **SQL querying**. 
