@@ -24,6 +24,7 @@ The database is named the 'Pathology Charges Database'. It contains the followin
 
 ## Problems experienced 
 Two of the features don't function fully. I have tried for weeks, in trying different code and editing my existing code, to try and get it working, but without success. The two features referred to are: 
+
 1 - Import New Charges Data 
 2 - Re-Process Charges Records 
 
