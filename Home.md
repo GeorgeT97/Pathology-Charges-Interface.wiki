@@ -5,13 +5,13 @@ This wiki contains a brief overview of the Pathology Charges Interface, currentl
 ## Background 
 
 ## Program Features 
-1 - Import New Charges Data 
-2 - Re-Process Charges Records 
-3 - Validate Charges Data 
-4 - Update PAS Numbers 
-5 - Email Today's Validation Errors 
-6 - Maintain file locations 
-7 - Maintain Chargeable Items and Source Locations 
+1 Import New Charges Data 
+2 Re-Process Charges Records 
+3 Validate Charges Data 
+4 Update PAS Numbers 
+5 Email Today's Validation Errors 
+6 Maintain file locations 
+7 Maintain Chargeable Items and Source Locations 
 ## Data Involved 
 The database is named the 'Pathology Charges Database'. It contains the following tables: 
 - Users 
