@@ -4,6 +4,8 @@ This wiki contains a brief overview of the Pathology Charges Interface, currentl
 
 ## Background 
 
+In September 2015, a work colleage of my Dad sent me email, asking me if I could develop a program for him. The program he wanted was a Pathology Charges Interface, to replace the one they use currently, in the Finance Department for Private Patients, at the Royal Free Hospital. 
+
 ## Program Features 
 1- Import New Charges Data 
 2- Re-Process Charges Records 
